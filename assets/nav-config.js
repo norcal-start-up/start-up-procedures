@@ -16,6 +16,52 @@
    ========================================================================= */
 
 const SOP_LIBRARY = [
+  /* ---------- Supervisor: learning paths ---------- */
+  {
+    id: "hub-learning-paths",
+    title: "Learning Paths",
+    blurb: "Short, ordered reading lists with a video overview. Start here.",
+    file: "sops/hub-learning-paths.md",
+    group: "Learning paths",
+    roles: ["supervisor"],
+    featured: ["supervisor"]
+  },
+  {
+    id: "path-getting-started",
+    title: "Getting Started",
+    blurb: "About 19 min · Everyone new to the Start-Up Hub.",
+    file: "sops/path-getting-started.md",
+    group: "Learning paths",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "path-running-the-week",
+    title: "Running the Week",
+    blurb: "About 10 min · Supervisors, after Getting Started.",
+    file: "sops/path-running-the-week.md",
+    group: "Learning paths",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "path-when-something-goes-wrong",
+    title: "When Something Goes Wrong",
+    blurb: "About 12 min · Supervisors, for daily troubleshooting.",
+    file: "sops/path-when-something-goes-wrong.md",
+    group: "Learning paths",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "path-maintaining-the-hub",
+    title: "Maintaining the Hub",
+    blurb: "About 20 min · Paid seats: anyone who changes how the Hub is built.",
+    file: "sops/path-maintaining-the-hub.md",
+    group: "Learning paths",
+    roles: ["supervisor"],
+    featured: []
+  },
   /* ---------- Supervisor: Airtable dispatch + job tracking guides ---------- */
   {
     id: "start-up-hub",

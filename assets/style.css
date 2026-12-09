@@ -686,3 +686,6 @@ details.form-sec.is-complete .acc-count { color: var(--green); }
   .type-form details.form-sec > summary { color: #000; border-bottom: 2px solid #000; }
   .type-form { padding-bottom: 0; }
 }
+
+/* Learning path video overview */
+figure.shot.video video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--ink); }

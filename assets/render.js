@@ -521,7 +521,11 @@ function buildChecklists(root) {
       const box = li.querySelector("input");
       const key = "check:" + pageKey + ":" + listIndex + ":" + i;
       box.disabled = false;
-      box.checked = !!store(key);
+      const saved = store(key);
+      const link = li.querySelector("a[href*='file=']");
+      let read = false;
+      if (link) { try { read = !!store("read:" + new URL(link.getAttribute("href"), location.href).searchParams.get("file")); } catch (e) {} }
+      box.checked = saved === null ? read : !!saved;
       li.classList.toggle("done", box.checked);
       const label = el("label", "check-row");
       box.replaceWith(label);
@@ -559,7 +563,9 @@ function updateProgress() {
       $$("#content .checklist input[type=checkbox]").forEach(b => { if (b.checked) { b.checked = false; b.dispatchEvent(new Event("change")); } });
     });
   }
-  $(".progress-text", p).textContent = done + " of " + boxes.length + " done";
+  const minsOf = b => { const m = /(\d+)\s*min/.exec(b.closest("li").textContent); return m ? +m[1] : 0; };
+  const left = boxes.filter(b => !b.checked).reduce((t, b) => t + minsOf(b), 0);
+  $(".progress-text", p).textContent = done + " of " + boxes.length + " done" + (left ? " · about " + left + " min left" : "");
   $(".progress-fill", p).style.width = (100 * done / boxes.length) + "%";
   p.classList.toggle("is-complete", done === boxes.length);
 }
@@ -817,6 +823,7 @@ async function renderSopPage() {
   const type = (meta.type || "").toLowerCase();
   const shown = title || entry.title;
   pageKey = entry.id || file;
+  store("read:" + file, Date.now()); // learning paths tick this article off automatically
   document.title = shown + " · Start-Up SOPs";
 
   const art = el("article", "article type-" + (slugify(type) || "page"));
