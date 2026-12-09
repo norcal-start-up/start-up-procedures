@@ -17,10 +17,10 @@ Every job has one **Status**. Most changes happen on their own. You only set a s
 <table>
 <thead><tr><th>Status</th><th>What it means</th><th>How it gets here</th><th>What happens next</th></tr></thead>
 <tbody>
-<tr><td><strong>Set Status</strong></td><td>New job from the monthly job list. Nobody has looked at it yet.</td><td>Added by the job-list import</td><td>You pick Backlog or Active.</td></tr>
+<tr><td><strong>Set Status</strong></td><td>Nobody has looked at it yet. A Status needs to be added.</td><td>Added by the monthly job-list import</td><td>You pick Backlog, Active, On Hold, etc.</td></tr>
 <tr><td><strong>Backlog</strong></td><td>Booked, not started.</td><td>You set it</td><td>Turns Active <strong>by itself</strong> once the job has a Job Number, a Lead Tech, and a PM.</td></tr>
-<tr><td><strong>Active</strong></td><td>Work is underway.</td><td>Automatic (see Backlog), or you set it</td><td>Gets its full SOP checklist and Coverage Board dates right away.</td></tr>
-<tr><td><strong>On Hold</strong></td><td>Paused (owner hold, waiting on equipment, and so on).</td><td>You set it</td><td>Drops off the Coverage Board overnight. Set it back to Active to resume. The checklist stays.</td></tr>
+<tr><td><strong>Active</strong></td><td>Work is underway.</td><td>You set it, OR Automatically (see Backlog).</td><td>Gets its full SOP checklist and Coverage Board dates right away.</td></tr>
+<tr><td><strong>On Hold</strong></td><td>Paused (owner hold, waiting on equipment, etc.).</td><td>You set it</td><td>Drops off the Coverage Board overnight. Set Status to Active to resume. The checklist stays.</td></tr>
 <tr><td><strong>Add Warranty</strong></td><td>Every checkpoint is closed (100%). Warranty dates are needed.</td><td>Automatic at 100%</td><td>You enter Warranty Start and Warranty Term.</td></tr>
 <tr><td><strong>Under Warranty</strong></td><td>Job is done and under warranty.</td><td>Automatic once both warranty fields are filled</td><td>Archives itself the day after <strong>Warranty End</strong>.</td></tr>
 <tr><td><strong>Archived</strong></td><td>Finished, warranty over. Kept for the record.</td><td>Automatic</td><td>Nothing. You can still open it, and you can <a href="sop.html?role=supervisor&file=sops%2Fhub-restore-archived-job.md">restore it</a> any time.</td></tr>
