@@ -30,18 +30,23 @@ The **checklist** is where phase tasks are logged.
 |---|---|---|
 | Job Tracker | One row per job: phase, progress, lead, PM | Daily glance |
 | Job Checklists | Tick each checkpoint Done or N/A | As work happens |
-| SOP Checklist | Master list every job copies | When the SOP changes |
+| Master Job Checklist (Service Setup) | Master list every job copies | When the SOP changes |
 
 ## Job status
+- **Set Status:** New from the monthly job list. Pick Backlog or Active.
 - **Backlog:** Booked, not started.
 - **Active:** Work underway. The status changes and the checklist is created **automatically** once a job has a Job Number, Lead Tech, and PM.
 - **On Hold:** Paused. Set by hand. Set it back to Active to resume.
-- **Archived:** Finished. Happens **automatically** when every checkpoint is closed (100%).
+- **Add Warranty:** Every checkpoint is closed (100%). Happens **automatically**. Enter Warranty Start and Warranty Term.
+- **Under Warranty:** Happens **automatically** once both warranty fields are filled.
+- **Archived:** Finished. Happens **automatically** the day after Warranty End.
+
+Full details: [Job Statuses, Start to Finish](sop.html?role=supervisor&file=sops%2Fhub-job-statuses.md).
 
 ## Starting a job
 
 ### Set up a new job
-1. Go to **Job Tracker**, then **Planned**, and open the job.
+1. Go to **Job Tracker**, set the **Status** dropdown to **Set Status** or **Backlog**, and open the job.
 2. Add the **Deadline** if there is one.
 3. Tick **Commissioning In Scope** if Cx applies (you can change this later).
 4. Add the **Job Number**, **Lead Tech**, and **PM**. Once all three are in, the job turns Active and its checklist appears.
@@ -49,7 +54,7 @@ The **checklist** is where phase tasks are logged.
 > Important: Commissioning can change mid-job. Unticked, the commissioning steps show as *Not in scope* and count as closed. Tick the box later and they reopen right away.
 
 ## Schedule status
-Every job with a deadline gets a status. The Job Tracker and Service Dashboard sort by it.
+Every job with a deadline gets a status. The Job Tracker and Dashboard sort by it.
 
 | Status | Means |
 |---|---|

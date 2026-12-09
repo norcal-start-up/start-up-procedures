@@ -54,6 +54,142 @@ const SOP_LIBRARY = [
     featured: ["supervisor"]
   },
 
+  /* ---------- Supervisor: Start-Up Hub help (Airtable how-to) ---------- */
+  {
+    id: "hub-start-here",
+    title: "Start-Up Hub Basics",
+    blurb: "Which workspace to open, what each page is for, and how to find things.",
+    file: "sops/hub-start-here.md",
+    group: "Hub help: Start here",
+    roles: ["supervisor"],
+    featured: ["supervisor"]
+  },
+  {
+    id: "hub-job-statuses",
+    title: "Job Statuses, Start to Finish",
+    blurb: "Every status, what moves a job along, and warranty.",
+    file: "sops/hub-job-statuses.md",
+    group: "Hub help: Start here",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-monthly-job-list",
+    title: "Add This Month's Jobs",
+    blurb: "The monthly job list: automatic import, manual upload, and failed imports.",
+    file: "sops/hub-monthly-job-list.md",
+    group: "Hub help: Everyday tasks",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-crew",
+    title: "Add, Change, or Retire a Crew Member",
+    blurb: "New hires, union and team changes, roles, and supervisors.",
+    file: "sops/hub-crew.md",
+    group: "Hub help: Everyday tasks",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-job-changes-undo",
+    title: "Fix a Job Detail with Undo",
+    blurb: "Put back any job change from the last 90 days.",
+    file: "sops/hub-job-changes-undo.md",
+    group: "Hub help: Fix a mistake",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-restore-archived-job",
+    title: "Restore an Archived Job",
+    blurb: "Bring a finished job back in a few clicks.",
+    file: "sops/hub-restore-archived-job.md",
+    group: "Hub help: Fix a mistake",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-what-undo-cant-undo",
+    title: "What Undo Can't Undo",
+    blurb: "Which mistakes are permanent, and what to do first.",
+    file: "sops/hub-what-undo-cant-undo.md",
+    group: "Hub help: Fix a mistake",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-system-alerts",
+    title: "Got a System Alert Email?",
+    blurb: "What the Guardrail and Health Check emails mean and how to fix each item.",
+    file: "sops/hub-system-alerts.md",
+    group: "Hub help: Fix a mistake",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-troubleshooting",
+    title: "Something Looks Wrong",
+    blurb: "What you see, why, and the fix.",
+    file: "sops/hub-troubleshooting.md",
+    group: "Hub help: Fix a mistake",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-change-safely",
+    title: "Changing the Hub Safely",
+    blurb: "For paid seats: what is safe, what to leave alone, and what depends on what.",
+    file: "sops/hub-change-safely.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-add-field",
+    title: "Add a Field and Show It on a Page",
+    blurb: "For paid seats: create a field, add it to pages, and publish.",
+    file: "sops/hub-add-field.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-change-pages",
+    title: "Change a Page or the Left Menu",
+    blurb: "For paid seats: pages, tabs, dashboard sections, and detail pages.",
+    file: "sops/hub-change-pages.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-dropdowns",
+    title: "Add or Change Dropdown Options",
+    blurb: "For paid seats: which options are safe to rename, and why not to delete.",
+    file: "sops/hub-dropdowns.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-automations",
+    title: "What the Automations Do",
+    blurb: "For paid seats: every automation in plain words, and how to check one.",
+    file: "sops/hub-automations.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
+  {
+    id: "hub-access",
+    title: "Give Someone Access",
+    blurb: "For paid seats: invite people at the right level, and offboarding.",
+    file: "sops/hub-access.md",
+    group: "Hub help: Changing the Hub",
+    roles: ["supervisor"],
+    featured: []
+  },
   /* ---------- Start-up procedures ---------- */
   {
     id: "start-up-lifecycle",
@@ -200,7 +336,7 @@ const ROLE_BLURBS = {
 // button on that role's home page. They open in a new tab.
 const ROLE_EXTRAS = {
   supervisor: [
-    { label: "Open Service Workspace ↗", url: "https://airtable.com/appe3ibHthgBJFYUs/pagJFZqMkCM45r6QJ", group: "Supervisor tools" }
+    { label: "Open Service Workspace ↗", url: "https://airtable.com/appe3ibHthgBJFYUs/pageiDUZ2Od8i2dHk", group: "Supervisor tools" }
   ]
 };
 

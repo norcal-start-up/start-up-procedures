@@ -2,7 +2,7 @@
 
 Everything supervisors run in Airtable lives in the **Start-Up Hub**. You work in it through the **Service Workspace** pages.
 
-> Note: The Dispatch Board, Job Tracker, and SOP Checklist each have their own guide. This page covers the rest: the Coverage Board, the Crew page, forecast emails, holidays, tools, and what techs see.
+> Note: The Dispatch Board, Job Tracker, and SOP Checklist each have their own guide. This page covers the rest: the Coverage Board, the crew roster, forecast emails, holidays, tools, and what techs see.
 
 <div class="clear"></div>
 
@@ -12,17 +12,19 @@ Everything supervisors run in Airtable lives in the **Start-Up Hub**. You work i
 <table>
 <thead><tr><th>Page</th><th>What it's for</th></tr></thead>
 <tbody>
-<tr><td>Service Dashboard</td><td>Today at a glance: active jobs, overdue and behind jobs, and who is where</td></tr>
+<tr><td>Dashboard</td><td>Today at a glance: dates to watch, active jobs, and who is where</td></tr>
 <tr><td>Dispatch Timeline / Calendar</td><td>Book, move, and split assignments</td></tr>
 <tr><td>Coverage Board</td><td>Find the next two weeks' uncovered days and fill them</td></tr>
-<tr><td>Job Tracker</td><td>Job status, phase, and schedule pace</td></tr>
+<tr><td>Job Tracker</td><td>Every job: status, phase, and schedule pace</td></tr>
 <tr><td>Job Checklists</td><td>Tick each checkpoint Done or N/A</td></tr>
-<tr><td>SOP Checklist</td><td>The master list every new job copies</td></tr>
-<tr><td>Crew</td><td>Add, edit, or retire technicians</td></tr>
-<tr><td>Holidays</td><td>Union holiday rules (they reach the calendar on their own)</td></tr>
 <tr><td>Tool Assignments</td><td>Who has which tools right now, and what came back</td></tr>
-<tr><td>Tool List</td><td>The approved tool list and standard vehicle kit</td></tr>
-<tr><td>My Email Settings</td><td>Turn your forecast emails on or off</td></tr>
+<tr><td>Help &amp; How-To</td><td>Links to every guide, by question</td></tr>
+<tr><td>Master Crew Roster (Service Setup)</td><td>Add, edit, or retire technicians</td></tr>
+<tr><td>Holidays (Service Setup)</td><td>Union holiday rules (they reach the calendar on their own)</td></tr>
+<tr><td>Master Job Checklist (Service Setup)</td><td>The master list every new job copies</td></tr>
+<tr><td>Tool List (Service Setup)</td><td>The approved tool list and standard vehicle kit</td></tr>
+<tr><td>My Email Settings (Service Setup)</td><td>Turn your forecast emails on or off</td></tr>
+<tr><td>Import History and Job Changes (Service Setup)</td><td>Monthly job-list uploads, and every job change with Undo</td></tr>
 </tbody>
 </table>
 </div>
@@ -81,20 +83,22 @@ Supervisors with no open techs get no email. Techs never get this email.
 </ol>
 </div>
 
-> Note: A tech shows up in your forecast when you're picked as their **Supervisor** on the Crew page.
+> Note: A tech shows up in your forecast when you're picked as their **Supervisor** on the Master Crew Roster.
 
 </div> </details>
 
 <details class="accordion"> <summary>Crew: adding, editing, and retiring techs</summary> <div class="accordion-body">
 
+Full guide: [Add, Change, or Retire a Crew Member](sop.html?role=supervisor&file=sops%2Fhub-crew.md).
+
 <figure class="shot">
-  <img src="assets/img/supervisor/crew.png" alt="Crew page listing technicians with union local and active status" loading="lazy">
+  <img src="assets/img/supervisor/crew.png" alt="Master Crew Roster listing technicians with union local and active status" loading="lazy">
 </figure>
 
 <div class="numbered-group">
 <h4>Add a tech</h4>
 <ol>
-<li>On the <strong>Crew</strong> page, click <strong>+</strong> at the bottom of the list.</li>
+<li>In <strong>Service Setup</strong>, open <strong>Master Crew Roster</strong> and click <strong>Add Technician</strong>.</li>
 <li>Fill in <strong>Name</strong>, <strong>Team</strong>, <strong>Role</strong>, <strong>Level</strong>, <strong>Union Local</strong>, <strong>Location</strong>, <strong>Email</strong>, and <strong>Supervisor</strong>.</li>
 <li><strong>Active</strong> ticks itself. Within the hour they appear on the Coverage Board, and their union holidays land on their calendar.</li>
 </ol>
@@ -142,17 +146,19 @@ Nobody adds holidays by hand. Each honored holiday lands on every matching tech'
 </ol>
 </div>
 
-- **Someone leaving?** Check their **Tools Out** count on the Crew page. It should be 0 before you untick Active.
+- **Someone leaving?** Check their **Tools Out** count on the Master Crew Roster. It should be 0 before you untick Active.
 - **Tool List:** add, rename, or retire tools here. Untick **Active** to retire a tool without losing its history. **In Standard Kit** marks what every new vehicle gets.
 
 </div> </details>
 
 <details class="accordion"> <summary>What techs see</summary> <div class="accordion-body">
 
-Techs get a separate, view-only workspace with two pages:
+Techs get a separate, view-only workspace called **My Schedule**:
 
 - **My Schedule:** only their own assignments.
-- **My Checklists:** checklists for jobs they lead, or jobs where you've ticked their Checklist Access.
+- **Job Checklists:** checklists for jobs they lead, or jobs where you've ticked their Checklist Access.
+- **Tool Assignments** and **My Van:** what they're carrying.
+- **Help & SOPs:** links to the field SOPs for their role.
 
 **Supervisor Notes** and **Out** reasons never appear on tech pages or in emails.
 
