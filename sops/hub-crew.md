@@ -1,10 +1,10 @@
 # Add, Change, or Retire a Crew Member
 Type: Reference
 
-Everyone on the crew lives on one list: **Service Setup > Master Crew Roster**. What you enter there decides their holidays, which supervisor's forecast they're in, and whether they show up on the Coverage Board.
+Everyone on the crew lives on one list: **Service Setup > Crew Roster**. What you enter there decides their holidays, which supervisor's forecast they're in, and whether they show up on the Coverage Board.
 
 > **Do this**
-> - **New hire:** on **Master Crew Roster**, click **Add Technician**. Fill in every field on the form and submit.
+> - **New hire:** on **Crew Roster**, click **Add Technician**. Fill in every field on the form and submit.
 > - **Something changed** (union local, team, supervisor, role): open their row and change that field. It saves as you go.
 > - **Leaving:** check that their **Tools Out** count is 0, then untick **Active**. Don't delete them.
 

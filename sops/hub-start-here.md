@@ -22,7 +22,7 @@ The Start-Up Hub is the Airtable system behind dispatch, job tracking, coverage,
 - **Dashboard:** today at a glance. Dates to watch, active jobs by category, and who's where today.
 - **Dispatch Calendar / Dispatch Timeline:** book, move, and split assignments.
 - **Coverage Board:** the next two weeks' uncovered days, ready to fill.
-- **Job Tracker:** every job, with dropdowns to narrow by status, category, or PM.
+- **Job Tracker:** every job, with dropdowns to narrow by status, category, or PM. The **Import Job List** button here is where you upload the monthly job list.
 - **Job Checklists:** tick each checkpoint Done or N/A.
 - **Tool Assignments:** who has which tools.
 - **Draft Queue:** truck-stock orders waiting to go out.
@@ -32,10 +32,10 @@ Pages ending in **(archived)** are old versions kept for reference. Use the page
 
 **Service Setup**
 
-- **Master Crew Roster:** add, edit, or retire techs.
+- **Crew Roster:** add, edit, or retire techs.
 - **Holidays:** union holiday rules.
-- **Master Job Checklist:** the checklist every new active job copies.
-- **Master PM Roster:** every project manager. Rename a PM here once and every job updates.
+- **Job Checklist:** the master checklist every new active job copies. Not the same as **Job Checklists** in Service Workspace, where you tick off each job's steps.
+- **PM Roster:** every project manager. Rename a PM here once and every job updates.
 - **Tool List / Master Tool Catalog / Van Stock / Vendors:** tools and truck stock.
 - **My Email Settings:** your forecast emails.
 - **Import History:** every job-list upload and its summary.

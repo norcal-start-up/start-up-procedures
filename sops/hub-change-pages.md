@@ -49,5 +49,5 @@ All of this happens in Edit, in the left menu itself.
 
 Rosters are ordinary list pages. You can add or hide fields, change sort order, and add tabs or dropdowns the same way as any other page.
 
-**Don't** add a filter that hides retired people from the Master Crew Roster without also giving a way to see them (a tab like "Retired"). Otherwise nobody can find them to bring them back.
+**Don't** add a filter that hides retired people from the Crew Roster without also giving a way to see them (a tab like "Retired"). Otherwise nobody can find them to bring them back.
 

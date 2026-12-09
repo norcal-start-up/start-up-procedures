@@ -33,7 +33,7 @@ Find what you're seeing in the left column. Try the fix. If it's still wrong, co
 | You see… | Why | Fix |
 |---|---|---|
 | No labor forecast email | Your forecast days are off, or none of your techs have open days | Check My Email Settings. No open days means no email, on purpose. |
-| A tech is missing from my forecast | You're not their Supervisor, they're not Start-Up, or they're not Active | Fix it on Master Crew Roster. |
+| A tech is missing from my forecast | You're not their Supervisor, they're not Start-Up, or they're not Active | Fix it on Crew Roster. |
 | A system alert or health check email | Something needs fixing | See [Got a System Alert Email?](sop.html?role=supervisor&file=sops%2Fhub-system-alerts.md) |
 
 ## Pages and access

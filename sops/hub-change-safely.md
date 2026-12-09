@@ -28,7 +28,7 @@ Type: Reference
 - [Rename a dropdown option](sop.html?role=supervisor&file=sops%2Fhub-dropdowns.md) other than Role
 - [Turn an automation off](sop.html?role=supervisor&file=sops%2Fhub-automations.md)
 - Change a formula field
-- Edit the Master Job Checklist (changes future jobs only)
+- Edit the Job Checklist in Service Setup (changes future jobs only)
 - Change who has access
 
 **🛑 Don't (ask first)**
@@ -71,7 +71,7 @@ Dropdown options are different. Formulas can only read an option's **wording**. 
 | A job's Job Number | The next import adds the old number back as a new job if it's still on the master list |
 | A tech's Team, Union Local, or Active | Holidays, calendar colors, Coverage Board, and forecasts |
 | A tech's Supervisor | Which forecast email they're in |
-| The Master Job Checklist | Only jobs that turn Active after the change. Existing checklists stay as they are. |
+| The Job Checklist in Service Setup | Only jobs that turn Active after the change. Existing checklists stay as they are. |
 | Holidays | Every matching tech's calendar, about 90 days ahead |
 | A Supervisor's email | Where forecasts and system alerts go |
 

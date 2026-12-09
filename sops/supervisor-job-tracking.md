@@ -30,7 +30,7 @@ The **checklist** is where phase tasks are logged.
 |---|---|---|
 | Job Tracker | One row per job: phase, progress, lead, PM | Daily glance |
 | Job Checklists | Tick each checkpoint Done or N/A | As work happens |
-| Master Job Checklist (Service Setup) | Master list every job copies | When the SOP changes |
+| Job Checklist (Service Setup) | Master list every job copies | When the SOP changes |
 
 ## Job status
 - **Set Status:** New from the monthly job list. Pick Backlog or Active.
