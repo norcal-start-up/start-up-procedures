@@ -1,4 +1,5 @@
 # What the Automations Do
+Type: Reference
 
 **For paid seats.** Automations are the Hub's background helpers. They create checklists, add holidays, send forecasts, and keep the calendar clean. They all start with **SVC -** and live in the base under **Automations** (top of the screen).
 
@@ -6,27 +7,20 @@
 >
 > **Something looks broken?** Check the automation's **Run history** before changing anything (steps below).
 
-<div class="clear"></div>
+## Check if an automation is working
 
-<details class="accordion" open> <summary>Check if an automation is working</summary> <div class="accordion-body">
+**Read the run history**
 
-<div class="numbered-group">
-<h4>Read the run history</h4>
-<ol>
-<li>Open the Start-Up Hub base and click <strong>Automations</strong> at the top.</li>
-<li>Click the automation by name. Its toggle shows <strong>On</strong> or <strong>Off</strong>.</li>
-<li>Click <strong>Run history</strong>. Each run shows a green check (worked) or a red mark (failed).</li>
-<li>Click a failed run to see which step failed and the error message, in plain words where possible.</li>
-</ol>
-</div>
+1. Open the Start-Up Hub base and click **Automations** at the top.
+2. Click the automation by name. Its toggle shows **On** or **Off**.
+3. Click **Run history**. Each run shows a green check (worked) or a red mark (failed).
+4. Click a failed run to see which step failed and the error message, in plain words where possible.
 
 - **Shows "unpublished changes"?** Someone edited it but didn't click **Update**. The old version is still running.
 - **Failed once, worked after?** Usually a hiccup. Nothing to do.
 - **Failing every time?** Don't edit its steps. Note the error and the time, and contact the Hub owner.
 
-</div> </details>
-
-<details class="accordion"> <summary>Turning one off safely</summary> <div class="accordion-body">
+## Turning one off safely
 
 Only turn one off if it's actively causing harm (for example, sending wrong emails). Then:
 
@@ -35,13 +29,11 @@ Only turn one off if it's actively causing harm (for example, sending wrong emai
 3. Turn it back on.
 4. Check whether anything that happened while it was off needs doing by hand. For example, jobs set Active while "Create Checklist" was off won't have a checklist. The daily health check email lists those.
 
-</div> </details>
-
-<details class="accordion"> <summary>Every automation, in plain words</summary> <div class="accordion-body">
+## Every automation, in plain words
 
 **Jobs**
 
-- **Job - Auto Activate:** turns a Backlog job Active once it has a Job Number, Lead Tech, and PM.
+- **Job - Auto Activate:** turns a Backlog or Set Status job Active on its start date, once it has a Job Number, Lead Tech, and PM.
 - **Job Active - Create Checklist:** gives every newly Active start-up job its full SOP checklist (once per job).
 - **Job Active - Add Job Dates:** adds the job's days to the Coverage Board when it turns Active.
 - **Job - 100% to Add Warranty:** moves a job to Add Warranty when every checkpoint is closed.
@@ -79,4 +71,3 @@ Only turn one off if it's actively causing harm (for example, sending wrong emai
 
 **Off on purpose** (not in use yet, or replaced): the weekly tech schedule email, Missing Start Dates digest, Van Stock and Draft Queue steps, and older versions marked as replaced in their descriptions. Leave these off unless the Hub owner says otherwise.
 
-</div> </details>

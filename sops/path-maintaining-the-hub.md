@@ -4,21 +4,20 @@
 
 How to add fields, change pages, and manage dropdowns, automations, and access without breaking anything. Read Changing the Hub Safely first.
 
-<figure class="shot video">
+**Watch first:** a short overview of this path (under a minute).
+
 <video controls preload="metadata" poster="assets/video/maintaining-the-hub.jpg" src="assets/video/maintaining-the-hub.mp4"></video>
-<figcaption>Watch first: a short overview of this path (about 1 minute, no sound).</figcaption>
-</figure>
 
 ## Your path
 
 Open each article in order. It ticks itself off once you've opened it, or tick it yourself. Your progress is saved on this device.
 
-- [ ] [Changing the Hub Safely](sop.html?role=supervisor&file=sops%2Fhub-change-safely.md) · 4 min<br><small>What's safe, what to leave alone, and what depends on what.</small>
-- [ ] [Add or Change Dropdown Options](sop.html?role=supervisor&file=sops%2Fhub-dropdowns.md) · 3 min<br><small>Which options are safe to rename, and why not to delete.</small>
-- [ ] [Add a Field and Show It on a Page](sop.html?role=supervisor&file=sops%2Fhub-add-field.md) · 4 min<br><small>Create a field, add it to pages, and publish.</small>
-- [ ] [Change a Page or the Left Menu](sop.html?role=supervisor&file=sops%2Fhub-change-pages.md) · 3 min<br><small>Pages, tabs, dashboard sections, and detail pages.</small>
-- [ ] [What the Automations Do](sop.html?role=supervisor&file=sops%2Fhub-automations.md) · 4 min<br><small>Every automation in plain words, and how to check one.</small>
-- [ ] [Give Someone Access](sop.html?role=supervisor&file=sops%2Fhub-access.md) · 2 min<br><small>Invite people at the right level, and offboarding.</small>
+- [ ] [Changing the Hub Safely](sop.html?role=supervisor&file=sops%2Fhub-change-safely.md) · 4 min. What's safe, what to leave alone, and what depends on what.
+- [ ] [Add or Change Dropdown Options](sop.html?role=supervisor&file=sops%2Fhub-dropdowns.md) · 3 min. Which options are safe to rename, and why not to delete.
+- [ ] [Add a Field and Show It on a Page](sop.html?role=supervisor&file=sops%2Fhub-add-field.md) · 4 min. Create a field, add it to pages, and publish.
+- [ ] [Change a Page or the Left Menu](sop.html?role=supervisor&file=sops%2Fhub-change-pages.md) · 3 min. Pages, tabs, dashboard sections, and detail pages.
+- [ ] [What the Automations Do](sop.html?role=supervisor&file=sops%2Fhub-automations.md) · 4 min. Every automation in plain words, and how to check one.
+- [ ] [Give Someone Access](sop.html?role=supervisor&file=sops%2Fhub-access.md) · 2 min. Invite people at the right level, and offboarding.
 
 ## Done?
 

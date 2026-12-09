@@ -35,7 +35,7 @@ The **checklist** is where phase tasks are logged.
 ## Job status
 - **Set Status:** New from the monthly job list. Pick Backlog or Active.
 - **Backlog:** Booked, not started.
-- **Active:** Work underway. The status changes and the checklist is created **automatically** once a job has a Job Number, Lead Tech, and PM.
+- **Active:** Work underway. Happens **automatically** on the start date once a job has a Job Number, Lead Tech, and PM, or set it by hand sooner. The checklist is created the moment it turns Active.
 - **On Hold:** Paused. Set by hand. Set it back to Active to resume.
 - **Add Warranty:** Every checkpoint is closed (100%). Happens **automatically**. Enter Warranty Start and Warranty Term.
 - **Under Warranty:** Happens **automatically** once both warranty fields are filled.

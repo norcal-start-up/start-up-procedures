@@ -1,4 +1,5 @@
 # Add This Month's Jobs
+Type: Reference
 
 New jobs come from the **NorCal Active Job List**. The Hub adds any job it doesn't have yet. It never changes jobs it already has.
 
@@ -8,9 +9,7 @@ New jobs come from the **NorCal Active Job List**. The Hub adds any job it doesn
 > 3. **Wait a minute or two,** then check **Import History**. The newest row says what was added.
 > 4. **Open the Job Tracker,** set the **Status** dropdown to **Set Status**, and give each new job a real status. See [Job Statuses](sop.html?role=supervisor&file=sops%2Fhub-job-statuses.md).
 
-<div class="clear"></div>
-
-<details class="accordion" open> <summary>What the import does (and doesn't do)</summary> <div class="accordion-body">
+## What the import does (and doesn't do)
 
 **It does:**
 
@@ -25,9 +24,7 @@ New jobs come from the **NorCal Active Job List**. The Hub adds any job it doesn
 - Create checklists or Coverage Board dates. Those come when a job turns Active.
 - Remove jobs that dropped off the list.
 
-</div> </details>
-
-<details class="accordion"> <summary>Read the import summary</summary> <div class="accordion-body">
+## Read the import summary
 
 Each upload gets a row on **Import History** with:
 
@@ -37,38 +34,25 @@ Each upload gets a row on **Import History** with:
 
 **A note says a category or contract type was left blank?** Add that option to the dropdown (see [Dropdown Options](sop.html?role=supervisor&file=sops%2Fhub-dropdowns.md)), then fill it in on the job by hand.
 
-</div> </details>
-
-<details class="accordion"> <summary>The import failed</summary> <div class="accordion-body">
+## The import failed
 
 Open the **Failed** row on Import History. The **Error** field says why in plain words.
 
-<div class="table-scroll">
-<table>
-<thead><tr><th>Error says…</th><th>Fix</th></tr></thead>
-<tbody>
-<tr><td>Old .xls format</td><td>Open it in Excel, choose Save As, pick .xlsx or .csv, and upload again.</td></tr>
-<tr><td>Could not find a "Job Number" column header</td><td>Wrong file. Make sure it's the NorCal Active Job List, not a different report.</td></tr>
-<tr><td>Missing required column(s)</td><td>The list's layout changed. Check that "Job Number" and "Job Name" columns still exist, spelled exactly that way.</td></tr>
-<tr><td>The new-job Status option… was deleted</td><td>Someone deleted the Set Status option. Follow the system alert email to add it back, then upload again.</td></tr>
-<tr><td>Stopped partway</td><td>Some jobs may already be added. Check Job Changes before uploading again. Uploading again never creates duplicates, because jobs already in the Hub are skipped.</td></tr>
-</tbody>
-</table>
-</div>
+| Error says… | Fix |
+|---|---|
+| Old .xls format | Open it in Excel, choose Save As, pick .xlsx or .csv, and upload again. |
+| Could not find a "Job Number" column header | Wrong file. Make sure it's the NorCal Active Job List, not a different report. |
+| Missing required column(s) | The list's layout changed. Check that "Job Number" and "Job Name" columns still exist, spelled exactly that way. |
+| The new-job Status option… was deleted | Someone deleted the Set Status option. Follow the system alert email to add it back, then upload again. |
+| Stopped partway | Some jobs may already be added. Check Job Changes before uploading again. Uploading again never creates duplicates, because jobs already in the Hub are skipped. |
 
-</div> </details>
-
-<details class="accordion"> <summary>Fix a PM name that came in wrong</summary> <div class="accordion-body">
+## Fix a PM name that came in wrong
 
 The import matches PMs ignoring capitals, extra spaces, and periods. If the list spells someone differently (for example "Jon Smith" vs "Jonathan Smith"), the import adds them as a new PM.
 
-<div class="numbered-group">
-<h4>Merge a duplicate PM</h4>
-<ol>
-<li>In <strong>Service Setup</strong>, open <strong>Master PM Roster</strong>.</li>
-<li>On the correct PM, add the other spelling to <strong>Also Spelled As</strong>. Future imports will match it.</li>
-<li>Move any jobs from the duplicate PM to the correct one, then untick <strong>Active</strong> on the duplicate.</li>
-</ol>
-</div>
+**Merge a duplicate PM**
 
-</div> </details>
+1. In **Service Setup**, open **Master PM Roster**.
+2. On the correct PM, add the other spelling to **Also Spelled As**. Future imports will match it.
+3. Move any jobs from the duplicate PM to the correct one, then untick **Active** on the duplicate.
+

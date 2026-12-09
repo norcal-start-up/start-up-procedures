@@ -688,4 +688,4 @@ details.form-sec.is-complete .acc-count { color: var(--green); }
 }
 
 /* Learning path video overview */
-figure.shot.video video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--ink); }
+.article-body video { display: block; width: 100%; height: auto; border-radius: var(--radius); background: var(--ink); }
